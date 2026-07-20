@@ -2,11 +2,14 @@
 
 Uma ferramenta automatizada e simplificada para criação de pendrives bootáveis do Windows, projetada para contornar restrições de download e garantir compatibilidade máxima.
 
-<img width="1232" height="453" alt="image" src="https://github.com/user-attachments/assets/a92cd8d5-898a-4115-8052-0f0a5912cfc5" />
+<img width="979" height="512" alt="image" src="https://github.com/user-attachments/assets/0497d333-388a-4cb0-966d-45584bd7b581" />
 
 <img width="1232" height="565" alt="image" src="https://github.com/user-attachments/assets/0051ba92-8e1f-4c64-bf86-bc421b3bce55" />
 
 <img width="1241" height="683" alt="image" src="https://github.com/user-attachments/assets/31af1d17-e414-4a6d-a07b-4f6d9c424e6a" />
+
+<img width="979" height="512" alt="image" src="https://github.com/user-attachments/assets/1570bd87-7d94-4806-82db-0e582d0afbd9" />
+
 
 
 ## 🚀 Funcionalidades
@@ -16,7 +19,7 @@ Uma ferramenta automatizada e simplificada para criação de pendrives bootávei
 - **Feedback em tempo real**: Indicadores visuais de progresso e cronômetro para processos longos.
 
 ## 🛠️ Como usar
-1. Baixe o `MottaUSBTool.exe` disponível na aba [Releases](LINK_PARA_SUAS_RELEASES).
+1. Baixe o `MottaMediaCreator.exe` disponível na aba [Releases](LINK_PARA_SUAS_RELEASES).
 2. Execute o arquivo como **Administrador** (necessário para permissões de formatação de disco).
 3. Siga as instruções do menu intuitivo exibido no terminal.
 
